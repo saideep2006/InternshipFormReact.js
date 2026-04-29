@@ -1,0 +1,52 @@
+* {
+  margin: 6px;
+}
+
+.last {
+  display: flex;
+  gap: 3%;
+  padding-left: 1%;
+}
+
+fieldset {
+  width: 80%;
+}
+
+.container {
+  display: flex;
+  gap: 5%;
+}
+
+.container img {
+  width: 25%;
+  height: 25%;
+  padding-left: 20%;
+  padding-top: 10%;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(-45deg, #ee7752, gold, #23a6d5, #23d5ab);
+  background-size: 400% 400%;
+  animation: gradientMove 5s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+legend {
+  font-size: larger;
+  font: bold;
+}
